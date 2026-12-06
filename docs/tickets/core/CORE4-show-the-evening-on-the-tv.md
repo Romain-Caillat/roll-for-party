@@ -1,6 +1,6 @@
 # CORE4 · Show the evening on the TV
 
-**State** : blocked · /tv and the screen token are built; the Caddy and dnsmasq changes wait for Romain's go, with PLAT3
+**State** : blocked · /tv and the screen token are built; the Caddy and dnsmasq changes wait for Romain's go
 
 **Implements** : [TV view](../../platform/client/tv-view.md)
 
@@ -16,4 +16,4 @@
 
 **Done when** : During a real evening, the TV's own browser shows the live ranking and a game, and a LAN request to any other path gets 403.
 
-**Start** : needs `CORE3`; Caddyfile in `/mnt/storage/party/Caddyfile`, `docker/dnsmasq/dnsmasq.conf`.
+**Start** : needs `CORE3`; Caddyfile in `/mnt/storage/rfp/Caddyfile`, `docker/dnsmasq/dnsmasq.conf`.

@@ -118,3 +118,7 @@ Use an ISO date and link to the page, ticket or code where the decision lives.
 2026-12-06 · Puissance 4 series: best of 1, 3 or 5, stops once a player has the majority, a drawn round counts as played, equal wins rank both first, a random first player each round, any seated player starts the next round · close to party-games, simple to explain · `GAME1`
 
 2026-12-06 · CORE1-3 and GAME1 stay `in progress` until checked over NetBird after PLAT3; CORE4 waits for the go on the LXC 108 Caddy and PCT 101 dnsmasq changes · production changes are confirmed first · `CORE4`, `PLAT3`
+
+### 2026-12-06 · Production switch
+
+2026-12-06 · LXC 108 runs Roll for Party from one Docker image (this repo's `Dockerfile`), stack files in the homeserver repo `/mnt/storage/rfp/` on `mp1`, deployed by `gitops` like party-games was; rootfs grown to 20 GB for the Rust build cache; party-games stopped with its volume, image and last dump kept, no account carried over · the proven party-games pattern, a fresh database for a new platform · `PLAT3`

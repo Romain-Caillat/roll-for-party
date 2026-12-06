@@ -1,6 +1,6 @@
 # PLAT3 · Switch LXC 108 to Roll for Party
 
-**State** : to do · After GAME1
+**State** : in progress · deployed 2026-12-06, party-games stopped; to verify a guest playing over NetBird
 
 **Implements** : [Tech stack](../../platform/server/tech-stack.md)
 
@@ -16,4 +16,4 @@
 
 **Done when** : A guest plays Puissance 4 at `party.secretofarasgrasa.com` over NetBird, and no party-games process runs on LXC 108.
 
-**Start** : `/mnt/storage/party/` (compose, Caddyfile, deploy.sh), `gitops/projects.yaml`; needs `GAME1`.
+**Start** : `/mnt/storage/rfp/` (compose, Caddyfile, deploy.sh), `gitops/projects.yaml`, `/var/log/rfp-deploy.log`.
