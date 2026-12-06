@@ -6,4 +6,5 @@ Rules for what the platform offers as a whole.
 | Rule | State | Resolved by |
 |---|---|---|
 | [Every game in one app](every-game-in-one-app.md) | provisional · 2026-12-06 | Tech stack, Development environment |
+| [Game catalog](game-catalog.md) | settled · 2026-12-06 | Game modules |
 <!-- index:end -->

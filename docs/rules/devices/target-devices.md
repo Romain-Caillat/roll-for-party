@@ -1,25 +1,24 @@
 # Target devices
 
-**State** : to define
+**State** : provisional · 2026-12-06
 
-**Question** : Which screen does each kind of game target?
-
-**Options** :
-
-- Party games on the phone, RPG on PC, one responsive web app.
-- Everything on PC first, phone later.
-- Everything on the phone, RPG included.
-
-**Recommendation** : Party games phone first, RPG PC first (Promptus design rule), in one web app.
+**Rule** : Every game plays on a phone and on a PC. A TV can join a session as a shared screen that players watch but do not control.
 
 **Diagram** :
 
 ```text
-party evening -> phone (touch)      RPG chapter -> PC (keyboard, mouse, gamepad)
+phone ─┐
+PC ────┼─> same session <── TV (shared screen: RPG table, evening ranking)
 ```
 
-**Why** : Layout, controls and PixelLab asset sizes all depend on it.
+**Details** :
 
-**Impacts** : Client layout, asset scale, Tauri shell or not.
+- Party games: phone or PC, same rules, layout adapted.
+- TV: the RPG table and the evening ranking first; other games when it helps.
+- RPG controls per device are settled with the RPG design, which will still change.
 
-**Resolved by** : [Web client](../../platform/client/web-client.md)
+**Why** : Covering the three screens is what makes one platform worth more than two apps.
+
+**Impacts** : Responsive client, a TV view per game that needs one, asset sizes readable on a TV.
+
+**Resolved by** : [Web client](../../platform/client/web-client.md), [TV view](../../platform/client/tv-view.md)

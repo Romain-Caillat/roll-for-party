@@ -1,6 +1,6 @@
 # PLAT1 · Scaffold the workspace
 
-**State** : blocked · Tech stack to define
+**State** : to do
 
 **Implements** : [Tech stack](../../platform/server/tech-stack.md)
 
@@ -8,7 +8,7 @@
 
 **Scope** :
 
-- Cargo workspace (`back/`, `shared/`) and `front/`, Devotion conventions.
+- Cargo workspace (`back/`, `shared/`, `src-tauri/`) and `front/`, Devotion conventions.
 - `GET /api/health` checking PostgreSQL, one migration.
 - `bun run dev`, `test`, `lint`; CI runs them with the doc checks.
 

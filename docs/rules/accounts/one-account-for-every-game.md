@@ -12,11 +12,11 @@ NetBird peer -> nb-gate (IP -> user) -> account found by email, or created
 
 **Details** :
 
-- party-games already works this way (since 2026-12-05); its existing accounts are kept.
+- party-games already works this way (since 2026-12-05); it has no real users, so no account is migrated.
 - Promptus accounts, if any, merge into the same table by email.
 
 **Why** : Guests already proved who they are to NetBird; asking again adds friction and a second secret.
 
-**Impacts** : Accounts from party-games must be migrated before the switch.
+**Impacts** : Accounts start empty; the last party-games dump is kept, not imported.
 
 **Resolved by** : [NetBird sign-in](../../platform/server/netbird-sign-in.md)

@@ -27,6 +27,7 @@ constraint that would change a guarantee as a rule to define.
 | [Accounts](rules/accounts/index.md) | Who a player is across games |
 | [Sessions](rules/sessions/index.md) | A running game players create and join |
 | [Devices](rules/devices/index.md) | The screens players use |
+| [Evenings](rules/evenings/index.md) | A planned evening of several games |
 | [Look](rules/look/index.md) | What the games look like |
 
 ## Platform pieces

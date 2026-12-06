@@ -5,5 +5,5 @@ Sheets for building and running the project.
 <!-- index:start -->
 | Sheet | Resolves | State |
 |---|---|---|
-| [Development environment](development-environment.md) | Every game in one app | to define |
+| [Development environment](development-environment.md) | Every game in one app | settled · 2026-12-06 |
 <!-- index:end -->

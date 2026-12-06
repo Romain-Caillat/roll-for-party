@@ -1,24 +1,19 @@
 # Web client
 
-**State** : to define
+**State** : provisional · 2026-12-06
 
-**Resolves** : [Target devices](../../rules/devices/target-devices.md)
+**Resolves** : [Target devices](../../rules/devices/target-devices.md), [An evening has a winner](../../rules/evenings/an-evening-has-a-winner.md)
 
-**Question** : One responsive web app, or a web app plus a Tauri shell for the RPG?
-
-**Options** :
-
-- Web only: React + Vite, served by the Axum server.
-- Web plus Tauri desktop for the RPG, as planned in Promptus.
-
-**Recommendation** : Web only first; Tauri when a feature needs it.
+**Solution** : One React app, responsive for phone and PC, with a TV view a browser on the TV opens by joining a session code. Tauri wraps the same app when native apps are wanted.
 
 **Diagram** :
 
 ```text
-browser -> Axum serves the built client -> same API for every game
+browser (phone, PC) -> player view  ┐
+browser (TV)        -> TV view      ┼-> Axum serves the built client, one API
+Tauri (later)       -> same app     ┘
 ```
 
-**Limits** : UI text goes through i18n, English keys, French translation file.
+**Limits** : How the TV reaches the app: [TV view](tv-view.md). UI text goes through i18n, English keys, French translation file.
 
 **Tickets** : -

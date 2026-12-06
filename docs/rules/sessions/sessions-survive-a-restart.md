@@ -1,24 +1,22 @@
 # Sessions survive a restart
 
-**State** : to define
+**State** : settled · 2026-12-06
 
-**Question** : Does a running game survive a server restart or a deployment?
-
-**Options** :
-
-- No: game state in memory, as in party-games today. A deploy ends every running game.
-- Yes: game state in PostgreSQL. Costs a write per move; Promptus needs it anyway for chapters.
-
-**Recommendation** : Yes. Auto-deploy runs every five minutes, so in-memory state will cut games short.
+**Rule** : A running game, evening or RPG chapter survives a server restart or a deployment: players reconnect where they were.
 
 **Diagram** :
 
 ```text
-move -> server -> PostgreSQL -> restart -> session reloaded
+move -> server -> PostgreSQL -> restart -> session reloaded -> players reconnect
 ```
 
-**Why** : Decides the shape of the session store before any game is rebuilt.
+**Details** :
 
-**Impacts** : Session store design, deployment timing.
+- party-games keeps games in memory today: every deploy ends them. Not reproduced.
+- Deployments go through `gitops/` on the host.
+
+**Why** : The RPG resumes between evenings anyway, and auto-deploy must not cut a game short.
+
+**Impacts** : Every game stores its state in PostgreSQL; the session layer reloads it.
 
 **Resolved by** : [Realtime sessions](../../platform/server/realtime-sessions.md)
