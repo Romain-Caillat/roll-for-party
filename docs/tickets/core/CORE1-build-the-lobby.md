@@ -1,6 +1,6 @@
 # CORE1 · Build the lobby
 
-**State** : to do · Base
+**State** : in progress · built and tested in dev; to verify over NetBird after PLAT3; hover outlines a rough box, not the object shape yet
 
 **Implements** : [Lobby screen](../../platform/client/lobby-screen.md)
 

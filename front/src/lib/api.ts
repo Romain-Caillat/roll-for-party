@@ -36,3 +36,45 @@ function readPath(value: unknown, ...keys: string[]): unknown {
   }
   return current
 }
+
+/** A refusal or failure the UI can name: `code` is the server's `error.code`. */
+export class ApiError extends Error {
+  readonly status: number
+  readonly code: string
+
+  constructor(status: number, code: string) {
+    super(code)
+    this.status = status
+    this.code = code
+  }
+}
+
+/**
+ * Call the API and return its `data`. Throws an `ApiError` whose `code`
+ * is the server's (`notHost`, `codeNotFound`…) or `unreachable` when no
+ * usable answer came back.
+ */
+export async function api<T>(
+  method: 'GET' | 'POST' | 'PUT' | 'PATCH',
+  path: string,
+  body?: unknown,
+  signal?: AbortSignal,
+): Promise<T> {
+  let response: Response
+  try {
+    response = await fetch(`${API_BASE}${path}`, {
+      method,
+      signal,
+      credentials: 'same-origin',
+      headers: body === undefined ? undefined : { 'Content-Type': 'application/json' },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    })
+  } catch (e) {
+    if (signal?.aborted) throw e
+    throw new ApiError(0, 'unreachable')
+  }
+  const json: unknown = await response.json().catch(() => null)
+  if (response.ok) return readPath(json, 'data') as T
+  const code = readPath(json, 'error', 'code')
+  throw new ApiError(response.status, typeof code === 'string' ? code : 'unreachable')
+}

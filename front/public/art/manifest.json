@@ -1,0 +1,83 @@
+{
+  "palette": "palette.json",
+  "pixellabFolder": "c8aee48b-7a18-4451-af0d-72281483c7ee",
+  "assets": [
+    {
+      "file": "lobby/tavern.png",
+      "pixellabId": "fcf83025-226a-5182-be45-b32ceb30a963",
+      "job": "8ce08acb-4656-4d85-87dd-21dbb2a60a6f",
+      "tool": "create_image_pro",
+      "size": [
+        344,
+        192
+      ],
+      "palette": "rfp-trial-16",
+      "date": "2026-12-06",
+      "prompt": "Cozy but lively fantasy tavern turned into a game night room, side-on interior view. Warm wooden walls and floor lit by candles and hanging lanterns. Several round tables, each set up for a different party game: one with playing cards and poker chips, one with a big game board and dice, one with a connect-four style grid. In the back corner two glowing retro arcade cabinets with magenta and cyan neon light spilling onto the wood. A neon dice sign on the wall. Strong contrast, saturated colors, readable shapes, 16-bit SNES era pixel art, no characters, no text.",
+      "layers": "front/src/features/lobby/tavern.ts"
+    },
+    {
+      "file": "ui/panel.png",
+      "pixellabId": "facbb9fc-0f0f-43f9-a6e6-36999cad1838",
+      "tool": "create_ui_asset (split)",
+      "size": [
+        161,
+        81
+      ],
+      "nineSlice": {
+        "top": 12,
+        "right": 12,
+        "bottom": 12,
+        "left": 12
+      },
+      "palette": "rfp-trial-16",
+      "date": "2026-12-06",
+      "prompt": "Sober game menu UI for a tavern-themed party game app: dark polished wood frame with small brass corner caps, parchment panel, flat wooden buttons with a subtle bevel and cream text area, round avatar frame in wood and brass. Calm, clean, readable, no glow, no neon, 16-bit pixel art.",
+      "edit": "trimmed to its opaque box (6 px transparent margin removed)"
+    },
+    {
+      "file": "ui/button.png",
+      "pixellabId": "d703669d-d95b-4642-9a35-c598152283ff",
+      "edit": "pixelart_workbench e3e5bd4a-1f77-4302-9594-f166d8057f70: baked PLAY label painted over with #a0603a; trimmed to its opaque box (3 px transparent margin removed)",
+      "tool": "create_ui_asset (split)",
+      "size": [
+        81,
+        33
+      ],
+      "nineSlice": {
+        "top": 8,
+        "right": 10,
+        "bottom": 8,
+        "left": 10
+      },
+      "palette": "rfp-trial-16",
+      "date": "2026-12-06",
+      "prompt": "Same template as ui/panel.png."
+    },
+    {
+      "file": "ui/icon-button-mug.png",
+      "pixellabId": "ec1319f0-470e-45bc-a6b0-96836efba7e0",
+      "tool": "create_ui_asset (split)",
+      "size": [
+        38,
+        38
+      ],
+      "palette": "rfp-trial-16",
+      "date": "2026-12-06",
+      "prompt": "Same template as ui/panel.png."
+    },
+    {
+      "file": "ui/avatar-frame.png",
+      "pixellabId": "47e4f487-f2d2-4d76-b12e-3aaf318b5074",
+      "tool": "create_ui_asset (split)",
+      "size": [
+        65,
+        65
+      ],
+      "palette": "rfp-trial-16",
+      "date": "2026-12-06",
+      "prompt": "Same template as ui/panel.png. The hooded figure inside is a placeholder until characters are settled.",
+      "edit": "left edge of the neighbouring icon button erased, trimmed to its opaque box"
+    }
+  ]
+}

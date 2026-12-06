@@ -1,6 +1,6 @@
 # ART1 · Set up the art pipeline
 
-**State** : to do · Base
+**State** : done · 2026-12-06
 
 **Implements** : [PixelLab pipeline](../../platform/art/pixellab-pipeline.md)
 
@@ -16,3 +16,5 @@
 **Done when** : The tavern scene and the UI kit elements load from `front/public/art/` and every file has a manifest entry.
 
 **Start** : PixelLab folder `c8aee48b-7a18-4451-af0d-72281483c7ee`, `docs/design/samples/`; needs `PLAT1`.
+
+**Result** : `front/public/art/` holds the tavern scene, the four UI elements (blank button: the baked « PLAY » was painted over), `palette.json` and `manifest.json` with 9-slices and rough lobby boxes. `scripts/art_board.py` builds the review board. Tauri icons are still Promptus's.

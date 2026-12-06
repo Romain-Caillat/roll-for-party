@@ -210,6 +210,8 @@ async fn an_evening_pulls_players_in_and_ranks_them() {
 
     let (_, body) = call(&app, "POST", "/api/evenings", Some(&ana), None).await;
     let code = body["data"]["code"].as_str().unwrap().to_string();
+    let (_, body) = call(&app, "GET", "/api/me", Some(&ana), None).await;
+    assert_eq!(body["data"]["currentEvening"], code.as_str());
     for p in [&bob, &cyd, &dan, &eve] {
         let (status, body) = call(
             &app,

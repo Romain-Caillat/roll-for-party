@@ -108,3 +108,13 @@ Use an ISO date and link to the page, ticket or code where the decision lives.
 ### 2026-12-06 · Puissance 4 and Wordle specs
 
 2026-12-06 · Puissance 4 keeps its rules and adds the tavern look, series of 1/3/5, TV view, spectators; Wordle keeps its variants and settings, adds the tavern look and a colours-only TV view; Wordle spec left to Claude, Romain reviews after the first implementation of everything · games first rebuilt close to party-games, reworked from real feedback · `GAME1`, `GAME2`
+
+### 2026-12-06 · First implementation of the base
+
+2026-12-06 · UI kit elements trimmed to their opaque box and the baked « PLAY » painted out, so 9-slices and translated labels work; lobby hover uses rough boxes (`front/src/features/lobby/tavern.ts`), object-shaped outlines left for later · a working lobby before cutting the picture by hand · the outline is rectangular for now · `ART1`, `CORE1`
+
+2026-12-06 · `GET /api/me` returns the open evening (top bar banner) and `dev`; in development a select sets the `rfp_dev_as` cookie to play as Ana, Bob, Cyd or Dan · two players on one machine without NetBird · `CORE1`
+
+2026-12-06 · Puissance 4 series: best of 1, 3 or 5, stops once a player has the majority, a drawn round counts as played, equal wins rank both first, a random first player each round, any seated player starts the next round · close to party-games, simple to explain · `GAME1`
+
+2026-12-06 · CORE1-3 and GAME1 stay `in progress` until checked over NetBird after PLAT3; CORE4 waits for the go on the LXC 108 Caddy and PCT 101 dnsmasq changes · production changes are confirmed first · `CORE4`, `PLAT3`

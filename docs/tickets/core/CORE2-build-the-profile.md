@@ -1,6 +1,6 @@
 # CORE2 · Build the profile
 
-**State** : to do · Base
+**State** : in progress · built and tested in dev; to verify after a real evening
 
 **Implements** : [Profile screen](../../platform/client/profile-screen.md)
 

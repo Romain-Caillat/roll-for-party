@@ -18,9 +18,23 @@ use crate::state::AppState;
 /// Longest display name, in characters: it must fit a TV ranking row.
 const MAX_NAME: usize = 24;
 
-/// `GET /api/me`.
-pub async fn get(me: Me) -> Json<Value> {
-    Json(json!({ "data": { "id": me.id, "displayName": me.display_name } }))
+/// `GET /api/me`: who is signed in, the open evening they are in (for the
+/// top bar banner) and whether the development identity switch is on.
+pub async fn get(State(state): State<AppState>, me: Me) -> Result<Json<Value>, AppError> {
+    let evening: Option<String> = sqlx::query_scalar(
+        "SELECT e.code FROM evenings e JOIN evening_members m ON m.evening_id = e.id
+         WHERE m.account_id = $1 AND m.left_at IS NULL AND e.ended_at IS NULL
+         ORDER BY e.created_at DESC LIMIT 1",
+    )
+    .bind(me.id)
+    .fetch_optional(&state.pool)
+    .await?;
+    Ok(Json(json!({ "data": {
+        "id": me.id,
+        "displayName": me.display_name,
+        "currentEvening": evening,
+        "dev": state.dev_identity.is_some(),
+    }})))
 }
 
 #[derive(Deserialize)]

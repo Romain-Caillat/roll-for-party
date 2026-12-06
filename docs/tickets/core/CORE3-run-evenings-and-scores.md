@@ -1,6 +1,6 @@
 # CORE3 · Run evenings and scores
 
-**State** : to do · Base
+**State** : in progress · built and tested in dev; to verify in a real evening with a latecomer
 
 **Implements** : [Evenings and scores](../../platform/server/evenings-and-scores.md)
 

@@ -1,6 +1,6 @@
 # GAME1 · Rebuild Puissance 4
 
-**State** : to do · After the base
+**State** : in progress · built and tested in dev; to verify in a real evening over NetBird with the TV
 
 **Implements** : [Game modules](../../platform/server/game-modules.md)
 
@@ -16,4 +16,4 @@
 
 **Done when** : A real series is played over NetBird inside an evening, watched on the TV, and its result counts in the evening ranking.
 
-**Start** : party-games `src/lib/puissance4/game-logic.ts` and `GAMES.md`; needs `CORE1`, `CORE3`, `CORE4`, `ART1`.
+**Start** : party-games `src/lib/puissance4/game-logic.ts` and `GAMES.md`; needs `CORE1`, `CORE3`, `CORE4`, ART1 (done).

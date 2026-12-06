@@ -9,5 +9,140 @@
     "databaseDown": "The server answers, but its database is unreachable.",
     "unreachable": "The server is unreachable.",
     "retry": "Retry"
+  },
+  "common": {
+    "loading": "Loading…"
+  },
+  "errors": {
+    "generic": "Something went wrong. Try again.",
+    "unreachable": "The server is unreachable.",
+    "UNAUTHENTICATED": "You are not signed in through NetBird.",
+    "codeNotFound": "No open evening or game has this code.",
+    "sessionNotFound": "This game does not exist.",
+    "eveningNotFound": "This evening does not exist.",
+    "gameNotFound": "This game is not available.",
+    "notHost": "Only the host can do that.",
+    "notSeated": "You are not playing in this game.",
+    "notEnoughPlayers": "Not enough players yet.",
+    "tooManyPlayers": "This game is full.",
+    "notInLobby": "The game has already started.",
+    "notPlaying": "The game is not running.",
+    "notEnded": "The game is not over yet.",
+    "rematchInEvening": "In an evening, the host launches the next game.",
+    "pickPlayers": "Pick the players for this game.",
+    "notAMember": "Everyone picked must be in the evening.",
+    "gamePlaying": "A game is still running.",
+    "eveningEnded": "This evening is over.",
+    "invalidDisplayName": "A name has 1 to 24 characters."
+  },
+  "ranking": {
+    "rank": "{{rank}}.",
+    "withPoints": "{{name}} ({{points}})"
+  },
+  "dev": {
+    "switch": "Play as (development)",
+    "default": "Default identity"
+  },
+  "topBar": {
+    "evening": "Evening {{code}}"
+  },
+  "lobby": {
+    "codePlaceholder": "CODE",
+    "codeLabel": "Game or evening code",
+    "join": "Join",
+    "startEvening": "Start an evening",
+    "games": "Games",
+    "noGames": "No game is rebuilt yet.",
+    "players": "{{min}} to {{max}} players"
+  },
+  "session": {
+    "backToLobby": "Back to the tavern",
+    "backToEvening": "Back to the evening",
+    "code": "Code {{code}}",
+    "players": "Players {{count}}/{{max}}",
+    "host": "host",
+    "join": "Take a seat",
+    "start": "Start",
+    "waitingForHost": "Waiting for the host to start.",
+    "leave": "Leave",
+    "noScreen": "This game's screen is not built yet.",
+    "result": "Result",
+    "joinRematch": "Join the rematch",
+    "rematch": "Rematch"
+  },
+  "evening": {
+    "title": "Evening {{code}}",
+    "ended": "The evening is over",
+    "winners": "Winner: {{names}}",
+    "currentGame": "{{game}} is on.",
+    "goToGame": "Go to the game",
+    "ranking": "Ranking",
+    "points_one": "{{count}} point",
+    "points_other": "{{count}} points",
+    "gamesPlayed": "Games played",
+    "noGamesYet": "No game played yet.",
+    "join": "Join the evening",
+    "tvHint": "On the TV, open /tv and type {{code}}.",
+    "endConfirm": "End the evening and announce the winner?",
+    "end": "End the evening",
+    "leave": "Leave the evening",
+    "launch": "Next game",
+    "pickGame": "Pick a game",
+    "pickPlayers": "Pick up to {{max}} players",
+    "gameRunning": "A game is running",
+    "launchButton": "Launch"
+  },
+  "profile": {
+    "saved": "Name saved.",
+    "characterSoon": "Characters arrive later.",
+    "displayName": "Display name",
+    "save": "Save",
+    "stats": "Stats",
+    "eveningsWon_one": "{{count}} evening won",
+    "eveningsWon_other": "{{count}} evenings won",
+    "noGames": "No game played yet.",
+    "game": "Game",
+    "played": "Played",
+    "won": "Won",
+    "best": "Best",
+    "history": "Evenings",
+    "noEvenings": "No evening yet.",
+    "winner": "Winner: {{names}}",
+    "running": "Still running"
+  },
+  "tv": {
+    "pairTitle": "Type the evening code",
+    "pair": "Show the evening",
+    "joinHint": "Join the evening with the code {{code}}."
+  },
+  "games": {
+    "puissance4": {
+      "name": "Connect Four",
+      "round": "Round {{round}} of {{rounds}}",
+      "wins_one": "· {{count}} win",
+      "wins_other": "· {{count}} wins",
+      "toPlay": "· to play",
+      "draw": "Draw: the grid is full.",
+      "roundWon": "{{name}} aligns four!",
+      "fourInARow": "Four in a row!",
+      "yourTurn": "Your turn: pick a column.",
+      "theirTurn": "{{name}} is playing.",
+      "nextRound": "Next round",
+      "series": "Series",
+      "seriesOf_one": "{{count}} round",
+      "seriesOf_other": "Best of {{count}}",
+      "column": "Column {{column}}",
+      "errors": {
+        "notYourTurn": "It is not your turn.",
+        "columnFull": "This column is full.",
+        "invalidColumn": "This column does not exist.",
+        "roundOver": "The round is over.",
+        "roundNotOver": "The round is not over yet.",
+        "gameOver": "The game is over.",
+        "notAPlayer": "You are watching this game.",
+        "invalidRounds": "Pick 1, 3 or 5 rounds.",
+        "twoPlayers": "Connect Four is played by two."
+      }
+    }
   }
 }

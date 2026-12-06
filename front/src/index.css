@@ -2,9 +2,27 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-/* shadcn/ui defaults (neutral), replaced by the tavern tokens in CORE1. */
+/*
+ * Tavern tokens: the 16-colour palette of front/public/art/palette.json.
+ * The UI uses the wood, parchment and brass tones only; the neon tones
+ * belong to the scenes.
+ */
 
 @custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-ink: #1a1220;
+  --color-wood-dark: #3b2128;
+  --color-wood-mid: #6b3a2a;
+  --color-wood: #a0603a;
+  --color-brass: #e8a040;
+  --color-brass-light: #f6d365;
+  --color-parchment: #f2e3c0;
+  --color-parchment-light: #fff4dc;
+  --color-good: #9be564;
+  --color-bad: #e8433f;
+  --color-stone: #6e6a7a;
+}
 
 @theme inline {
   --color-background: var(--background);
@@ -25,53 +43,33 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --radius-sm: calc(var(--radius) * 0.6);
-  --radius-md: calc(var(--radius) * 0.8);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
 }
 
+/* shadcn variables mapped onto the tavern: dark wood room, parchment cards. */
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-}
-
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
+  --radius: 0;
+  --background: #1a1220;
+  --foreground: #f2e3c0;
+  --card: #f2e3c0;
+  --card-foreground: #3b2128;
+  --popover: #f2e3c0;
+  --popover-foreground: #3b2128;
+  --primary: #a0603a;
+  --primary-foreground: #fff4dc;
+  --secondary: #6b3a2a;
+  --secondary-foreground: #f2e3c0;
+  --muted: #3b2128;
+  --muted-foreground: #e8a040;
+  --accent: #f6d365;
+  --accent-foreground: #3b2128;
+  --destructive: #e8433f;
+  --border: #6b3a2a;
+  --input: #6b3a2a;
+  --ring: #f6d365;
 }
 
 @layer base {
@@ -81,5 +79,69 @@
   body {
     @apply bg-background text-foreground;
     margin: 0;
+    font-family: ui-rounded, "Trebuchet MS", system-ui, sans-serif;
+  }
+  img {
+    image-rendering: pixelated;
+  }
+}
+
+/* A dropped token falls from above the grid (--p4-from) to its cell. */
+@keyframes p4-drop {
+  from {
+    transform: translateY(var(--p4-from, -100%));
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@layer components {
+  /* Parchment panel in a wood frame: 9-slice of art/ui/panel.png at 2x. */
+  .rfp-panel {
+    border-style: solid;
+    /* A little wider than the 24px frame art, so text clears the wood. */
+    border-width: 26px;
+    border-image: url("/art/ui/panel.png") 12 fill / 24px / 0 stretch;
+    image-rendering: pixelated;
+    color: var(--color-wood-dark);
+  }
+
+  /* Wooden button: 9-slice of art/ui/button.png at 2x. */
+  .rfp-button {
+    border-style: solid;
+    /* The frame is drawn 18px/20px wide over a thinner border, so the
+       label sits on the wood instead of inside a thick frame. */
+    border-width: 8px 14px;
+    padding: 4px 2px;
+    border-image: url("/art/ui/button.png") 8 10 fill / 16px 20px / 0 stretch;
+    image-rendering: pixelated;
+    color: var(--color-parchment-light);
+    font-weight: 700;
+    text-shadow: 0 2px 0 var(--color-wood-dark);
+    cursor: pointer;
+  }
+  .rfp-button:hover:not(:disabled),
+  .rfp-button:focus-visible {
+    filter: brightness(1.12);
+    outline: none;
+  }
+  .rfp-button:active:not(:disabled) {
+    transform: translateY(2px);
+  }
+  .rfp-button:disabled {
+    filter: grayscale(0.7) brightness(0.8);
+    cursor: default;
+  }
+
+  .rfp-input {
+    background: var(--color-parchment-light);
+    border: 3px solid var(--color-wood-mid);
+    color: var(--color-wood-dark);
+    padding: 6px 10px;
+  }
+  .rfp-input:focus {
+    outline: 3px solid var(--color-brass-light);
+    outline-offset: 0;
   }
 }

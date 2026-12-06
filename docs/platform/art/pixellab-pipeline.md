@@ -23,4 +23,4 @@ palette + style refs -> PixelLab (MCP) -> HTML board -> Romain validates
 
 **Limits** : Character mode v3 takes no palette: characters are checked against it by eye.
 
-**Tickets** : [`ART1`](../../tickets/art/ART1-set-up-the-pixellab-project.md)
+**Tickets** : -

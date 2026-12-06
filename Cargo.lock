@@ -3040,6 +3040,7 @@ dependencies = [
  "futures-util",
  "percent-encoding",
  "rand 0.8.8",
+ "rfp_puissance4",
  "rfp_shared",
  "serde",
  "serde_json",
@@ -3051,6 +3052,16 @@ dependencies = [
  "tower-http",
  "tracing",
  "tracing-subscriber",
+ "uuid",
+]
+
+[[package]]
+name = "rfp_puissance4"
+version = "0.1.0"
+dependencies = [
+ "rfp_shared",
+ "serde",
+ "serde_json",
  "uuid",
 ]
 

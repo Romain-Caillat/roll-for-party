@@ -1,6 +1,6 @@
 # CORE4 · Show the evening on the TV
 
-**State** : to do · Base
+**State** : blocked · /tv and the screen token are built; the Caddy and dnsmasq changes wait for Romain's go, with PLAT3
 
 **Implements** : [TV view](../../platform/client/tv-view.md)
 
@@ -10,7 +10,7 @@
 
 - `/tv` page: enter the evening code, then evening room and game TV views, readable from a sofa.
 - Screen token: read-only, one evening, never a player.
-- LXC 108 Caddy: LAN allowed for `/tv` and its API only; everything else still 403 from the LAN.
+- LXC 108 Caddy: a matcher before the 403 lets `192.168.1.0/24` reach `/tv`, `/api/tv*`, `/api/live`, `/assets/*`, `/art/*` only, with `X-NB-*` stripped; everything else still 403 from the LAN.
 - PCT 101 dnsmasq: `party.secretofarasgrasa.com` -> `192.168.1.183`.
 - Risk: the LAN opening is a new door; verify from the LAN that every other path still answers 403.
 

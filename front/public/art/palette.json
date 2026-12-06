@@ -1,0 +1,22 @@
+{
+  "name": "rfp-trial-16",
+  "note": "The 16 trial colours. The UI kit uses only the wood, parchment and brass tones.",
+  "colors": {
+    "ink": "#1a1220",
+    "woodDark": "#3b2128",
+    "woodMid": "#6b3a2a",
+    "wood": "#a0603a",
+    "brass": "#e8a040",
+    "brassLight": "#f6d365",
+    "parchment": "#f2e3c0",
+    "parchmentLight": "#fff4dc",
+    "neonPink": "#ff3fa4",
+    "neonCyan": "#2de2e6",
+    "neonViolet": "#8a4fff",
+    "green": "#9be564",
+    "red": "#e8433f",
+    "navy": "#2b3a67",
+    "teal": "#1f5e6b",
+    "stone": "#6e6a7a"
+  }
+}

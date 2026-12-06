@@ -9,5 +9,140 @@
     "databaseDown": "Le serveur répond, mais sa base de données est injoignable.",
     "unreachable": "Le serveur est injoignable.",
     "retry": "Réessayer"
+  },
+  "common": {
+    "loading": "Chargement…"
+  },
+  "errors": {
+    "generic": "Une erreur est survenue. Réessaie.",
+    "unreachable": "Le serveur est injoignable.",
+    "UNAUTHENTICATED": "Tu n'es pas connecté via NetBird.",
+    "codeNotFound": "Aucune soirée ni partie ouverte n'a ce code.",
+    "sessionNotFound": "Cette partie n'existe pas.",
+    "eveningNotFound": "Cette soirée n'existe pas.",
+    "gameNotFound": "Ce jeu n'est pas disponible.",
+    "notHost": "Seul l'hôte peut faire ça.",
+    "notSeated": "Tu ne joues pas dans cette partie.",
+    "notEnoughPlayers": "Pas encore assez de joueurs.",
+    "tooManyPlayers": "La partie est complète.",
+    "notInLobby": "La partie a déjà commencé.",
+    "notPlaying": "La partie n'est pas en cours.",
+    "notEnded": "La partie n'est pas encore finie.",
+    "rematchInEvening": "Pendant une soirée, c'est l'hôte qui lance le jeu suivant.",
+    "pickPlayers": "Choisis les joueurs de cette partie.",
+    "notAMember": "Les joueurs choisis doivent être dans la soirée.",
+    "gamePlaying": "Une partie est encore en cours.",
+    "eveningEnded": "Cette soirée est terminée.",
+    "invalidDisplayName": "Un nom fait de 1 à 24 caractères."
+  },
+  "ranking": {
+    "rank": "{{rank}}.",
+    "withPoints": "{{name}} ({{points}})"
+  },
+  "dev": {
+    "switch": "Jouer en tant que (développement)",
+    "default": "Identité par défaut"
+  },
+  "topBar": {
+    "evening": "Soirée {{code}}"
+  },
+  "lobby": {
+    "codePlaceholder": "CODE",
+    "codeLabel": "Code de partie ou de soirée",
+    "join": "Rejoindre",
+    "startEvening": "Lancer une soirée",
+    "games": "Jeux",
+    "noGames": "Aucun jeu n'est encore refait.",
+    "players": "{{min}} à {{max}} joueurs"
+  },
+  "session": {
+    "backToLobby": "Retour à la taverne",
+    "backToEvening": "Retour à la soirée",
+    "code": "Code {{code}}",
+    "players": "Joueurs {{count}}/{{max}}",
+    "host": "hôte",
+    "join": "Prendre place",
+    "start": "Lancer",
+    "waitingForHost": "En attente du lancement par l'hôte.",
+    "leave": "Quitter",
+    "noScreen": "L'écran de ce jeu n'est pas encore construit.",
+    "result": "Résultat",
+    "joinRematch": "Rejoindre la revanche",
+    "rematch": "Revanche"
+  },
+  "evening": {
+    "title": "Soirée {{code}}",
+    "ended": "La soirée est terminée",
+    "winners": "Gagnant : {{names}}",
+    "currentGame": "{{game}} est en cours.",
+    "goToGame": "Aller à la partie",
+    "ranking": "Classement",
+    "points_one": "{{count}} point",
+    "points_other": "{{count}} points",
+    "gamesPlayed": "Parties jouées",
+    "noGamesYet": "Aucune partie jouée pour l'instant.",
+    "join": "Rejoindre la soirée",
+    "tvHint": "Sur la télé, ouvre /tv et tape {{code}}.",
+    "endConfirm": "Terminer la soirée et annoncer le gagnant ?",
+    "end": "Terminer la soirée",
+    "leave": "Quitter la soirée",
+    "launch": "Jeu suivant",
+    "pickGame": "Choisis un jeu",
+    "pickPlayers": "Choisis jusqu'à {{max}} joueurs",
+    "gameRunning": "Une partie est en cours",
+    "launchButton": "Lancer"
+  },
+  "profile": {
+    "saved": "Nom enregistré.",
+    "characterSoon": "Les personnages arrivent plus tard.",
+    "displayName": "Nom affiché",
+    "save": "Enregistrer",
+    "stats": "Statistiques",
+    "eveningsWon_one": "{{count}} soirée gagnée",
+    "eveningsWon_other": "{{count}} soirées gagnées",
+    "noGames": "Aucune partie jouée pour l'instant.",
+    "game": "Jeu",
+    "played": "Jouées",
+    "won": "Gagnées",
+    "best": "Meilleur",
+    "history": "Soirées",
+    "noEvenings": "Aucune soirée pour l'instant.",
+    "winner": "Gagnant : {{names}}",
+    "running": "En cours"
+  },
+  "tv": {
+    "pairTitle": "Tape le code de la soirée",
+    "pair": "Afficher la soirée",
+    "joinHint": "Rejoins la soirée avec le code {{code}}."
+  },
+  "games": {
+    "puissance4": {
+      "name": "Puissance 4",
+      "round": "Manche {{round}} sur {{rounds}}",
+      "wins_one": "· {{count}} victoire",
+      "wins_other": "· {{count}} victoires",
+      "toPlay": "· joue",
+      "draw": "Égalité : la grille est pleine.",
+      "roundWon": "{{name}} aligne quatre jetons !",
+      "fourInARow": "Quatre alignés !",
+      "yourTurn": "À toi : choisis une colonne.",
+      "theirTurn": "{{name}} joue.",
+      "nextRound": "Manche suivante",
+      "series": "Série",
+      "seriesOf_one": "{{count}} manche",
+      "seriesOf_other": "Au meilleur de {{count}}",
+      "column": "Colonne {{column}}",
+      "errors": {
+        "notYourTurn": "Ce n'est pas ton tour.",
+        "columnFull": "Cette colonne est pleine.",
+        "invalidColumn": "Cette colonne n'existe pas.",
+        "roundOver": "La manche est terminée.",
+        "roundNotOver": "La manche n'est pas finie.",
+        "gameOver": "La partie est terminée.",
+        "notAPlayer": "Tu regardes cette partie.",
+        "invalidRounds": "Choisis 1, 3 ou 5 manches.",
+        "twoPlayers": "Le Puissance 4 se joue à deux."
+      }
+    }
   }
 }
