@@ -1,0 +1,13 @@
+{
+  "app": {
+    "name": "Roll for Party",
+    "tagline": "Party games and role-playing nights, all in one tavern."
+  },
+  "health": {
+    "checking": "Checking the server…",
+    "ok": "The server and its database answer.",
+    "databaseDown": "The server answers, but its database is unreachable.",
+    "unreachable": "The server is unreachable.",
+    "retry": "Retry"
+  }
+}

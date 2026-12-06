@@ -15,8 +15,9 @@ client <-WebSocket-> Axum session hub -> game module -> PostgreSQL
 
 **How** :
 
-- One session layer shared by every game: codes, join, presence, reconnection.
-- Polling from party-games is dropped.
+- The socket carries invalidations only (`session:ABCD changed, version 7`); the client refetches its own view over HTTP, so a secret never rides a broadcast.
+- A write bumps its topic and calls `pg_notify` in the same transaction: no signal for a rolled-back write.
+- One session layer for every game: codes, join, seats, spectators, rematch.
 - Deployed by `gitops-deploy`, like the other projects on the host.
 
 **Tickets** : -

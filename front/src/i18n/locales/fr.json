@@ -1,0 +1,13 @@
+{
+  "app": {
+    "name": "Roll for Party",
+    "tagline": "Jeux de soirée et parties de rôle, tous dans la même taverne."
+  },
+  "health": {
+    "checking": "Vérification du serveur…",
+    "ok": "Le serveur et sa base de données répondent.",
+    "databaseDown": "Le serveur répond, mais sa base de données est injoignable.",
+    "unreachable": "Le serveur est injoignable.",
+    "retry": "Réessayer"
+  }
+}

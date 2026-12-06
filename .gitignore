@@ -24,3 +24,4 @@ docs/design/pixellab/raw/
 .claude/worktrees/
 __pycache__/
 *.pyc
+src-tauri/gen/

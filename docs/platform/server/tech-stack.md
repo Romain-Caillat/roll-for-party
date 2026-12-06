@@ -24,4 +24,4 @@ React client (web, Tauri later) -> Axum (API + WebSocket) -> PostgreSQL 17
 
 **Why** : Promptus is already rewritten on this stack; LXC 108 already has the guests' network access, name and cert.
 
-**Tickets** : [`PLAT1`](../../tickets/platform/PLAT1-scaffold-the-workspace.md), [`PLAT3`](../../tickets/platform/PLAT3-switch-lxc-108-to-roll-for-party.md)
+**Tickets** : [`PLAT3`](../../tickets/platform/PLAT3-switch-lxc-108-to-roll-for-party.md)

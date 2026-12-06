@@ -15,10 +15,11 @@ host edits /mnt/storage/roll-for-party -> mp -> PCT 105 builds and runs (Postgre
 **How** :
 
 - Run: `pct exec 105 -- bash -lc 'cd /mnt/storage/roll-for-party && <command>'`.
-- Its Promptus production (`promptus-door`, cert-sync line, gitops entry) goes away.
+- Repo on `mp1`; Rust stable, Bun 1.4, Docker 29 inside.
+- Promptus production stopped 2026-12-06 (`restart=no`); its dump stays in `/root/promptus-final/`.
 
 **Limits** : Files written from the host are uid 0: `chown -R --from=0:0 100000:100000` before building in the CT. No Node in the CT: Bun stands in. Vitest stays on 4.x.
 
 **Why** : Same toolchain as Promptus, already installed, 4 cores and 8 GB.
 
-**Tickets** : [`PLAT2`](../../tickets/platform/PLAT2-set-up-the-development-container.md)
+**Tickets** : -
