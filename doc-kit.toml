@@ -1,0 +1,83 @@
+# Documentation directory, relative to the project root.
+docs_dir = "docs"
+# Archive directory, relative to the documentation directory.
+archive_dir = "archive"
+# Maximum lines per page, including empty lines.
+max_page_lines = 45
+# Maximum content lines inside a fenced block.
+max_fence_lines = 15
+# Maximum items in a bullet list, including lists with blank lines between items.
+max_bullets = 5
+# Opening marker line for the generated portion of each index.
+index_start = "<!-- index:start -->"
+# Closing marker line for the generated portion of each index.
+index_end = "<!-- index:end -->"
+# Headers of the top-level tickets index.
+ticket_group_headers = ["Block", "Tickets"]
+# Index cell displayed when the indexed field has no local link.
+empty_links = "-"
+# Ticket title pattern, with the ticket ID in the first capture group.
+ticket_title = '^([A-Z][A-Z0-9]*(?:-[A-Za-z0-9]+)*) · .+$'
+# Each pair of kind and field entries describes a required backlink.
+reciprocal = [["rule", "Resolved by", "sheet", "Resolves"], ["sheet", "Tickets", "ticket", "Implements"]]
+# Source directories or files to scan, relative to the project root.
+code_roots = ["."]
+# Source file suffixes to scan, including the leading dot.
+code_suffixes = [".c", ".cpp", ".cs", ".css", ".go", ".h", ".java", ".js", ".jsx", ".kt", ".php", ".py", ".rb", ".rs", ".sh", ".sql", ".swift", ".ts", ".tsx", ".vue"]
+# Directory names pruned from source and Markdown searches.
+skip_dirs = [".git", ".claude", ".venv", "__pycache__", "node_modules", "target", "dist", "build", ".pytest_cache"]
+# Source files to exclude, relative to the project root.
+ignore_files = ["doc_kit.py", "scripts/doc_kit.py", "tests/test_doc_kit.py"]
+# External Markdown filenames or paths that are accepted without local resolution.
+external_docs = []
+
+[kinds.rule]
+# Directory relative to the documentation directory.
+dir = "rules"
+# Name of the field holding the page state.
+state_field = "State"
+# Regular expression matched against the entire state value.
+state = '(to define|provisional · .+|settled · .+)'
+# Ordered field names, with ? for optional fields and nested arrays for choices.
+template = ["State", [["Rule"], ["Question", "Options", "Recommendation"]], "Diagram", "?Details", "?Example", "Why", "Impacts", "Resolved by"]
+# Link field whose labels appear in the generated index.
+index_link = "Resolved by"
+# Order of the title link, page state and link labels in the generated index.
+index_columns = ["title", "state", "links"]
+# Display headers in the same order as index_columns.
+index_headers = ["Rule", "State", "Resolved by"]
+
+[kinds.sheet]
+# Directory relative to the documentation directory.
+dir = "platform"
+# Name of the field holding the page state.
+state_field = "State"
+# Regular expression matched against the entire state value.
+state = '(to define|provisional · .+|settled · .+)'
+# Ordered field names, with ? for optional fields and nested arrays for choices.
+template = ["State", "Resolves", [["Solution"], ["Question", "Options", "Recommendation"]], "Diagram", "?How", "?Limits", "?Why", "Tickets"]
+# Link field whose labels appear in the generated index.
+index_link = "Resolves"
+# Order of the title link, page state and link labels in the generated index.
+index_columns = ["title", "links", "state"]
+# Display headers in the same order as index_columns.
+index_headers = ["Sheet", "Resolves", "State"]
+
+[kinds.ticket]
+# Directory relative to the documentation directory.
+dir = "tickets"
+# Name of the field holding the page state.
+state_field = "State"
+# Regular expression matched against the entire state value.
+state = '(to specify|to do|in progress|blocked · [^·]+)( · .+)?'
+# Ordered field names, with ? for optional fields and nested arrays for choices.
+template = ["State", "Implements", "Goal", "?Diagram", "Scope", "Done when", "Start"]
+# Link field whose labels appear in the generated index.
+index_link = "Implements"
+# Order of the title link, page state and link labels in the generated index.
+index_columns = ["title", "state", "links"]
+# Display headers in the same order as index_columns.
+index_headers = ["Ticket", "State", "Implements"]
+
+# Literal substitutions applied to starter prose and examples by init.
+[starter_text]

@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Build
+target/
+node_modules/
+dist/
+.venv*/
+
+# PixelLab raw downloads (keep only curated assets in the repo)
+docs/design/pixellab/raw/
+
+# Editors / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Claude local
+.claude/settings.local.json
+.claude/worktrees/
+__pycache__/
+*.pyc
