@@ -14,4 +14,4 @@ party.secretofarasgrasa.com -> lobby -> Undercover | Blackjack | ... | Corsaires
 
 **Impacts** : One backend, one client, one deployment replace LXC 108 and the Promptus stack.
 
-**Resolved by** : [Tech stack](../../platform/server/tech-stack.md), [Development environment](../../platform/tooling/development-environment.md)
+**Resolved by** : [Tech stack](../../platform/server/tech-stack.md), [Development environment](../../platform/tooling/development-environment.md), [Production deployment](../../platform/tooling/production-deployment.md)
