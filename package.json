@@ -22,6 +22,6 @@
     "check:docs": "python3 scripts/doc_kit.py check && python3 scripts/doc_kit.py citations --check"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2"
+    "@tauri-apps/cli": "^2.13.1"
   }
 }
