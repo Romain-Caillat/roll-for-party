@@ -129,9 +129,9 @@ fn a_single_round_ends_the_game_with_the_winner_first() {
 fn a_full_grid_is_a_draw_and_a_drawn_series_is_a_tie() {
     let mut s = start(1);
     // No four anywhere in this pattern; only the top-left cell is left.
-    for r in 0..ROWS {
-        for c in 0..COLS {
-            s.board[r][c] = Some(((c / 2 + r) % 2) as u8);
+    for (r, row) in s.board.iter_mut().enumerate() {
+        for (c, cell) in row.iter_mut().enumerate() {
+            *cell = Some(((c / 2 + r) % 2) as u8);
         }
     }
     s.board[0][0] = None;
